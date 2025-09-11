@@ -1,0 +1,39 @@
+Slice [9] Pet Supplies
+Slice [6] Insurance
+Slice [5] Financial
+Slice [40] Shopping and Services
+Slice [7] Medical
+Slice [7] Travel
+Slice [20] Entertainment
+Slice [4] Political
+Slice [29] Marketing
+
+Pet Supplies [6] Relevant
+Pet Supplies [1] Not Relevant
+Pet Supplies [2] Way Off
+
+Insurance [1] Relevant
+Insurance [4] Not Relevant
+Insurance [1] Way Off
+
+Financial [2] Relevant
+Financial [2] Not Relevant
+Financial [1] Way Off
+
+Shopping and Services [29] Relevant
+Shopping and Services [3] Not Relevant
+Shopping and Services [8] Way Off
+
+Marketing [29] Not Relevant
+
+Medical [3] Relevant
+Medical [4] Not Relevant
+
+Travel [3] Relevant
+Travel [4] Not Relevant
+
+Entertainment [6] Relevant
+Entertainment [11] Not Relevant
+Entertainment [3] Way Off
+
+Political [4] Way Off
